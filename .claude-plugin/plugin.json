@@ -1,0 +1,8 @@
+{
+  "name": "thu-toolkit",
+  "version": "1.0.0",
+  "description": "Personal AI Engineer toolkit — diagram generation, project context switching, and workflow shortcuts",
+  "author": {
+    "name": "Thu"
+  }
+}
